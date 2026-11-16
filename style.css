@@ -181,11 +181,6 @@ li {
     color: #111625;
 }
 
-/* This one also formats list items, but specifically those that are in the contact-me-page, since the text here is a different color than the list items in the other pages. */
-.contact-list {
-    color: #111625;
-}
-
 /* This formats the text specifically belonging to the labels to follow the same conventions as that of the paragraph elements, having an Avenir font, a 10px font weight
 and that same deep, dark blue. */
 label {
@@ -242,13 +237,6 @@ main a:visited {
 /* Formats the links in the body to turn to dark blue when hovered over. */
 main a:hover {
     color: #111625;
-}
-
-/* This is used to format the input and labels together to turn them into block elements that are in different lines from each other so it looks better. */
-.input-and-label {
-    display: block;
-    margin-top: 20px;
-    margin-bottom: 20px;
 }
 
 /* This formats the button in the contact-me-page to be that same dark blue, with white text. The button was too small for my liking originally, so I also resized it
