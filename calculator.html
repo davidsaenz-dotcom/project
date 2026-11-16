@@ -8,7 +8,7 @@
     <title>Gravitation Calculator</title>
 </head>
 
-<body>
+<body id="calc-page">
     <!--The header section of a webpage holds all of a website's introductory info, that is why the nav bar is placed there.-->
     <header>
         <!--This <nav> tag is used to organize many hyperlink elements.
@@ -24,7 +24,7 @@
         </nav>
     </header>
 
-    <body>
+    <main>
         <h1>Newtonian Gravitation Calculator!</h1>
         <h2>How to Use:</h2>
         <p>First, select what you want to calculate for using the provided radio buttons. The inputs the program asks
@@ -33,19 +33,44 @@
             a list with your inputted values, alongside the calculated value.
         </p>
 
-        <input type="radio" id="mass1-button" name="">
+        <input type="radio" id="mass1-button" name="calculation-type">
         <label for="mass1-button">m<sub>1</sub></label>
 
-        <input type="radio" id="mass2-button">
+        <input type="radio" id="mass2-button" name="calculation-type">
         <label for="mass2-button">m<sub>2</sub></label>
 
-        <input type="radio" id="gravity-button">
+        <input type="radio" id="gravity-button" name="calculation-type">
         <label for="gravity-button">F<sub>g</sub></label>
 
-        <input type="radio" id="radius-button">
+        <input type="radio" id="radius-button" name="calculation-type">
         <label for="radius-button">r</label>
-    </body>
+        <div id="mass1">
+        <label for="mass1-input">Mass 1 (in grams): </label>
+        <input type="text" id="mass1-input">
+        </div>
 
+        <div id="mass2">
+        <label for="mass2-input">Mass 2 (in grams): </label>
+        <input type="text" id="mass2-input">
+        </div>
+
+        <div id="radius">
+        <label for="radius-input">Distance between objects (in meters): </label>
+        <input type="text" id="radius-input">
+        </div>
+
+        <button id="calculate">Calculate!</button>
+        <p id="final-result"></p>
+    </main>
+
+    <footer>
+        <!--Stating the author of the webpage-->
+        <p>Made by: David Sáenz</p>
+        <!--Stating the date last updated-->
+        <p>Last Updated: 11/15/2026</p>
+        <!--Stating some basic contact info-->
+        <p>Contact me at <a href="mailto:david_saenz@s.thevillageschool.com">david_saenz@s.thevillageschool.com</a></p>
+    </footer>
 </body>
 
 </html>
