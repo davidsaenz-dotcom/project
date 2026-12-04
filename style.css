@@ -299,7 +299,7 @@ iframe {
     height: 800px;
 }
 
-#mass1, #mass2 {
+#mass1, #mass2, #gravity, #radius{
     display: block;
     margin-left: 10px;
     margin-top: 15px;
