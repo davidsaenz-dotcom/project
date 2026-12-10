@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!--Setting up the HTML for the webpage, linking both the javascript and CSS.-->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,10 +11,8 @@
 </head>
 
 <body id="practice-page">
-    <!--The header section of a webpage holds all of a website's introductory info, that is why the nav bar is placed there.-->
     <header>
-        <!--This <nav> tag is used to organize many hyperlink elements.
-        I am using it to organize my main navigation bar.-->
+        <!--Here I am setting up my hyperlinks for navigation.-->
         <nav>
             <ul>
                 <!--All these links are connected to my other web pages-->
@@ -25,13 +24,18 @@
         </nav>
     </header>
 
+    <!--The main section holds 10 practice multiple choice questions.-->
     <main id="practice-main">
+        <!--This first section just provides some context on what this section is about.-->
         <section id="intro-practice">
             <h1>Practice</h1>
             <p>On this page you will find 10 practice problems that will test your conceptual understanding
                 of gravitation.
             </p>
         </section>
+        <!--The layout of the questions is pretty simple, you start with the question, then provide radio buttons with the answers, and once they hit the submit button
+        the p element at the end of the options will tell the user if they were right or not, and explain the answer.-->
+        <!--Question 1-->
         <section class="questions" id="question1">
             <h3>Two objects with masses M and m, whose center of gravity
                 lies a distance r away from each other, have a gravitational force
@@ -54,6 +58,7 @@
             <p id="answer1"></p>
         </section>
 
+        <!--Question 2-->
         <section class="questions" id="question2">
             <h3>Two objects exert a gravitational force of 80 N on each other.
                 If the distance between their centers is doubled, what is the new gravitational force?
@@ -73,6 +78,7 @@
             <p id="answer2"></p>
         </section>
 
+        <!--Question 3-->
         <section class="questions" id="question3">
             <h3>Two objects with masses M and m, separated by a distance r,
                 exert a gravitational force F<sub>g</sub> on each other. If their masses become 3M and 2m,
@@ -93,6 +99,7 @@
             <p id="answer3"></p>
         </section>
 
+        <!--Question 4-->
         <section class="questions" id="question4">
             <h3>Which of the following statements about Newton's law of universal gravitation is correct?
             </h3>
@@ -115,6 +122,7 @@
             <p id="answer4"></p>
         </section>
 
+        <!--Question 5-->
         <section class="questions" id="question5">
             <h3>Two spherical objects have masses of 500 kg and 800 kg.
                 Their centers are separated by 4 m. What is the gravitational force between them?
@@ -138,6 +146,7 @@
             <p id="answer5"></p>
         </section>
 
+        <!--Question 6-->
         <section class="questions" id="question6">
             <h3>Object A exerts a gravitational force of 25 N on object B. What gravitational force does object B exert
                 on object A?
@@ -159,6 +168,7 @@
             <p id="answer6"></p>
         </section>
 
+        <!--Question 7-->
         <section class="questions" id="question7">
             <h3>Two objects exert a gravitational force F<sub>g</sub> on each other. The mass of the first object is
                 increased by a factor of 4,
@@ -180,6 +190,7 @@
             <p id="answer7"></p>
         </section>
 
+        <!--Question 8-->
         <section class="questions" id="question8">
             <h3>What does the universal gravitational constant G represent in Newton's law of universal gravitation?
             </h3>
@@ -203,6 +214,7 @@
             <p id="answer8"></p>
         </section>
 
+        <!--Question 9-->
         <section class="questions" id="question9">
             <h3>Two pairs of objects are separated by the same distance.
                 <ul>
@@ -230,6 +242,7 @@
             <p id="answer9"></p>
         </section>
 
+        <!--Question 10-->
         <section class="questions" id="question10">
             <h3>Two objects with masses of 10 kg and 4 kg exert a gravitational force of 6.674*10<sup>-10</sup> N on
                 each other. What is the distance between their centers?
@@ -249,10 +262,13 @@
             <p id="answer10"></p>
         </section>
 
+        <!--This button is what fires the js function that'll check how many correct answers the user got, fill the feedback element at the end of each question,
+        and then fill the quiz results p element after it with the amount of questions the user got right out of the 10.-->
         <button id="submit-practice" onclick="checkAnswers()">Submit Answers</button>
         <p id="quiz-results"></p>
     </main>
 
+    <!--The footer just has more info about me and the webpage.-->
     <footer>
         <!--Stating the author of the webpage-->
         <p>Made by: David Sáenz</p>

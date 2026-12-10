@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!--Setting up the HTML for the webpage, linking both the javascript and CSS.-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,13 +11,11 @@
 </head>
 
 <body id="home-page">
-    <!--The header section of a webpage holds all of a website's introductory info, that is why the nav bar is placed there.-->
     <header>
-        <!--This <nav> tag is used to organize many hyperlink elements.
-        I am using it to organize my main navigation bar.-->
+        <!--Here I am setting up my hyperlinks for navigation.-->
         <nav>
             <ul>
-                <!--All these links are connected to my other web pages-->
+                <!--All these links are connected to my other web pages, creating the baseplate for navigation.-->
                 <a href="index.html" class="nav-home">Home</a>
                 <a href="calculator.html" class="nav-calc">Gravitation Calculator</a>
                 <a href="practice.html" class="nav-practice">Practice Problems</a>
@@ -24,8 +24,11 @@
         </nav>
     </header>
 
+
+    <!--The main section of the code will be dedicated to explaining Newtonian Gravitation, what it calculates for, and what each variable in the formula means.-->
     <main>
         <h1 id="title">Newtonian Gravitation</h1>
+        <!--I added a labelled diagram of Newtonian Gravitation-->
         <figure>
             <img src="https://turn2engineering.com/wp-content/uploads/2025/11/Law-of-Universal-Gravitation-Image.png"
                 alt="Newtonian gravitation is the gravitational
@@ -33,6 +36,7 @@
                 id="gravitation_diagram">
             <figcaption>This is a diagram of Newtonian Gravitation.</figcaption>
         </figure>
+        <!--Here I'm explaining how Newtonian Gravitation works.-->
         <h2>What is Newtonian Gravitation?</h2>
         <p>Newtonian Gravitation is a formula that helps us get the magnitude of the force of gravity between two
             objects. The core relationship of the formula is that when the distance
@@ -40,6 +44,7 @@
             and that if either of the masses is increased, so will the magnitude of
             the force of gravity between the two objects.</p>
         <h2>What is Gravitation Dependent On?</h2>
+        <!--Here I'm explaining what each variable represents and what units it's measured in.-->
         <p>It is dependent on 3 different variables and the universal gravitation constant G:</p>
         <ul>
             <li>m<sub>1</sub>: This is the mass of the first object, and is measured in kilograms.</li>
@@ -53,6 +58,7 @@
         </ul>
     </main>
 
+    <!--The footer just has more info about me and the webpage.-->
     <footer>
         <!--Stating the author of the webpage-->
         <p>Made by: David Sáenz</p>

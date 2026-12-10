@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!--Setting up the HTML for the webpage, linking both the javascript and CSS.-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,11 +13,10 @@
 <body id="resources-page">
     <!--The header section of a webpage holds all of a website's introductory info, that is why the nav bar is placed there.-->
     <header>
-        <!--This <nav> tag is used to organize many hyperlink elements.
-        I am using it to organize my main navigation bar.-->
+        <!--Here I am setting up my hyperlinks for navigation.-->
         <nav>
             <ul>
-                <!--All these links are connected to my other web pages-->
+                <!--All these links are connected to my other web pages, creating the baseplate for navigation.-->
                 <a href="index.html" class="nav-home">Home</a>
                 <a href="calculator.html" class="nav-calc">Gravitation Calculator</a>
                 <a href="practice.html" class="nav-practice">Practice Problems</a>
@@ -24,29 +25,38 @@
         </nav>
     </header>
 
+    <!--The main section of this page is dedicated to listing different resources on the topic and how they might help the user.-->
     <main>
         <h1>Extra Resources!!!</h1>
         <p>If you need some help learning gravitation or want to visualize it better, I have found two very good
             resources that'll help you out:
         </p>
 
+        <!--Here I made a list with resources like Khan Academy and a PheT Simulation.-->
         <ol id="resource-list">
             <li>
-                <h2><a href="https://www.khanacademy.org/science/hs-physics-tx/x52b5e54e482d5bbe:gravitation/x52b5e54e482d5bbe:newtons-law-of-gravitation/v/newtons_law_of_gravitation">Khan Academy</a></h2>
+                <h2><a
+                        href="https://www.khanacademy.org/science/hs-physics-tx/x52b5e54e482d5bbe:gravitation/x52b5e54e482d5bbe:newtons-law-of-gravitation/v/newtons_law_of_gravitation">Khan
+                        Academy</a></h2>
                 <p>Khan Academy has helpful videos that'll teach you all the physics behind the formula, and a bunch of
                     extra practice that'll help you master
                     gravitation.
                 </p>
             </li>
             <li>
+                <!--The PheT Simulation can be accessed from the anchor element, but I nested an iframe directly into the website so the user can just play with it without abandoning my website.-->
                 <h2>PheT Simulation of Gravitation</h2>
-                <p>If you want to visually play around with how gravitation works, you can use this simulation to visualize it better (for a full screen view click <a href="https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_all.html">here</a>):
+                <p>If you want to visually play around with how gravitation works, you can use this simulation to
+                    visualize it better (for a full screen view click <a
+                        href="https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_all.html">here</a>):
                 </p>
-                <iframe src="https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_all.html"></iframe>
+                <iframe
+                    src="https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_all.html"></iframe>
             </li>
         </ol>
     </main>
 
+    <!--The footer just has more info about me and the webpage.-->
     <footer>
         <!--Stating the author of the webpage-->
         <p>Made by: David Sáenz</p>

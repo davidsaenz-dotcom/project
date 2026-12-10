@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!--Setting up the HTML for the webpage, linking both the javascript and CSS.-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,13 +12,11 @@
 </head>
 
 <body id="calc-page">
-    <!--The header section of a webpage holds all of a website's introductory info, that is why the nav bar is placed there.-->
     <header>
-        <!--This <nav> tag is used to organize many hyperlink elements.
-        I am using it to organize my main navigation bar.-->
+        <!--Here I am setting up my hyperlinks for navigation.-->
         <nav>
             <ul>
-                <!--All these links are connected to my other web pages-->
+                <!--All these links are connected to my other web pages, creating the baseplate for navigation.-->
                 <a href="index.html" class="nav-home">Home</a>
                 <a href="calculator.html" class="nav-calc">Gravitation Calculator</a>
                 <a href="practice.html" class="nav-practice">Practice Problems</a>
@@ -25,7 +25,9 @@
         </nav>
     </header>
 
+    <!--The main section of this page is dedicated to display a calculator where the user can choose what to calculate for, and the page will change accordingly.-->
     <main>
+        <!--Here I'm giving a brief overview of how the calculator works.-->
         <h1>Newtonian Gravitation Calculator!</h1>
         <h2>How to Use:</h2>
         <p>First, select what you want to calculate for using the provided radio buttons. The inputs the program asks
@@ -35,6 +37,7 @@
             a list with your inputted values, alongside the calculated value.
         </p>
 
+        <!--This section of the calculator page will display three radio buttons that'll allow the user to choose what to calculate for.-->
         <input type="radio" id="mass-button" name="calculation-type">
         <label for="mass-button">m</label>
 
@@ -44,6 +47,9 @@
         <input type="radio" id="radius-button" name="calculation-type">
         <label for="radius-button">r</label>
 
+        <!--Based on what the user selected in the radio buttons, these divs will fill up accordingly to display the correct input fields required for the calculation.
+        It will also change the button so that each different calculation each has a button with its own individual onclick, calling the correct calculation required
+        to calculate for the desired value.-->
         <div id="mass1">
         </div>
 
@@ -62,6 +68,7 @@
         <p id="final-result"></p>
     </main>
 
+    <!--The footer just has more info about me and the webpage.-->
     <footer>
         <!--Stating the author of the webpage-->
         <p>Made by: David Sáenz</p>
