@@ -10,11 +10,14 @@ main {
     border-radius: 25px;
 }
 
+/* This stylizes the main section of the practice page so that it looks like the background. I do this so that the individual questions look like cards, not the whole
+body of the page. */
 #practice-main {
     background-color: #111625;
     padding: 0px;
 }
 
+/* Here I am centering the introduction section and styling it so it looks like a white card with a blue background. */
 #intro-practice {
     background-color: #ffffff;
     width: 80%;
@@ -26,6 +29,7 @@ main {
     border-radius: 25px;
 }
 
+/* This stylizes the paragraph element in the intro so that it is centered in the center of the card. */
 #intro-practice p {
     font-family: 'Avenir', sans-serif;
     font-weight: 10px;
@@ -33,6 +37,7 @@ main {
     text-align: center;
 }
 
+/* Here I'm stylizing all of the question cards, spacing them out, giving them a white background, and rounding their edges. */
 .questions {
     background-color: #ffffff;
     width: 80%;
@@ -44,6 +49,7 @@ main {
     border-radius: 25px;
 }
 
+/* Question 9 has a list of elements that describe the objects in the problem. I stylized them so that the text resembles that of the question. */
 #question9 h3 li {
     color: #c8102e;
 }
@@ -115,8 +121,8 @@ like a nav bar instead of links. */
     background-color: #111625;
 }
 
-/* This formats all the images in the website to be block. This way I can align them to the center using auto values for the margins on the size. I also tried to
-standarize the width among the pictures, but some of them would grow too tall, so I implemented a max-height as well. */
+/* This formats all the images in the website to be block. This way I can align them to the center using auto values for the margins on the size. I also tried to give
+the picture a good width, but the height would grow too tall, so I implemented a max-height as well. */
 img {
     display: block;
     max-height: 800px;
@@ -209,7 +215,7 @@ footer p {
     margin-right: 25px;
 }
 
-/* Formats the anchor element in the footer to ge a gold color when not visited yet. */
+/* Formats the anchor element in the footer to be a gold color when not visited yet. */
 footer a:link {
     color: #f2Ce4e;
 }
@@ -239,7 +245,7 @@ main a:hover {
     color: #111625;
 }
 
-/* This formats the button in the contact-me-page to be that same dark blue, with white text. The button was too small for my liking originally, so I also resized it
+/* This formats the button in the calculator page to be that same dark blue, with white text. The button was too small for my liking originally, so I also resized it
 and rounded the edges. */
 button {
     font-family: 'Avenir', sans-serif;
@@ -268,6 +274,7 @@ button:hover {
     height: 50px;
 }
 
+/* Here I stylized the practice button a little bit differently. I gave it a red background with navy text when not clicked or hovered over. */
 #submit-practice {
     font-family: 'Avenir', sans-serif;
     font-size: 20px;
@@ -281,6 +288,7 @@ button:hover {
     height: 50px;
 }
 
+/* When the practice button is hovered over, the backgound color and text color will just invert to help let the user know the page is interactive. */
 #submit-practice:hover {
     font-family: 'Avenir', sans-serif;
     font-size: 20px;
@@ -294,17 +302,24 @@ button:hover {
     height: 50px;
 }
 
+/* This just formats the size of the iframe within the page. I didn't want it to fill the whole page, but I wanted to give it a reasonable size. */
 iframe {
     width: 95%;
     height: 800px;
 }
 
-#mass1, #mass2, #gravity, #radius{
+/* Here I'm stylizing the input elements and their labels together so that they're treated as a full block and given their whole line. Then I also spaced them out using
+the margin. */
+#mass1,
+#mass2,
+#gravity,
+#radius {
     display: block;
     margin-left: 10px;
     margin-top: 15px;
 }
 
+/* Here I'm specifically giving the radius input a bottom margin so that it isn't to close to the calculation button. */
 #radius {
     display: block;
     margin-left: 10px;
@@ -312,6 +327,17 @@ iframe {
     margin-bottom: 15px;
 }
 
+/* This stylizes the question options to all be block elements. That way they're all organized in one orderly list. */
 .question-options {
     display: block;
+}
+
+p {
+    font-weight: bold;
+    font-size: 19px;
+}
+
+/* Here I'm hiding the list icon because I think the page looks better without them. */
+#resources-page li {
+    list-style-type: none;
 }
