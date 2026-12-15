@@ -332,6 +332,7 @@ the margin. */
     display: block;
 }
 
+/* This styling rule bolds the text and increases its size to make it more readable for users, since that was a piece of feedback I got pretty frequently. */
 p {
     font-weight: bold;
     font-size: 19px;
